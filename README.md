@@ -2,7 +2,9 @@
 
 A full-stack URL shortener built with Java, Spring Boot and MySQL. Paste a long link, get a short one, and track how many times it was opened.
 
-**Live demo:** 
+## 🌐 Live Demo
+
+[🚀 Click here to visit SnapLink](https://snaplink-m34m.onrender.com)
 
 
 ## Features
