@@ -2,8 +2,8 @@
 
 A full-stack URL shortener built with Java, Spring Boot and MySQL. Paste a long link, get a short one, and track how many times it was opened.
 
-**Live demo:** TUMHARA-LINK
-(Hosted on a free plan, so the first load may take up to a minute.)
+**Live demo:** 
+
 
 ## Features
 - Shorten any URL into a short code
